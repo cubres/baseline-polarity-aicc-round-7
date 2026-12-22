@@ -21,7 +21,6 @@ WordNet synonym and antonym evidence, simple morphology rules, a hand-picked lis
 | File | Contents |
 |---|---|
 | [baseline-polarity-aicc-round-7.ipynb](baseline-polarity-aicc-round-7.ipynb) | The solution |
-| [train.csv](train.csv), [test.csv](test.csv) | Competition data used by the notebook |
 | [submission.csv](submission.csv) | Generated predictions |
 | [kernel-metadata.json](kernel-metadata.json) | Kaggle kernel settings |
 
@@ -32,4 +31,8 @@ pip install numpy pandas scikit-learn nltk jupyter
 jupyter notebook baseline-polarity-aicc-round-7.ipynb
 ```
 
-The notebook looks for `train.csv` and `test.csv` next to it. Set `POLARITY_DATA_DIR` to use another folder. The first run needs internet access for the WordNet data.
+First download `train.csv` and `test.csv` from the [competition page](https://www.kaggle.com/competitions/polarity-aicc-round-7/data) and put them next to the notebook. Set `POLARITY_DATA_DIR` to use another folder. The first run needs internet access for the WordNet data.
+
+## Licence
+
+Our own code is under the [MIT licence](LICENSE). The competition data belongs to its owners and is not included.
